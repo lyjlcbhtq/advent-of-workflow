@@ -1,0 +1,9 @@
+{
+  "crateId": "CR-7",
+  "totalToys": 6,
+  "builtToys": 5,
+  "defectiveToys": [
+    "YOYO"
+  ],
+  "totalWeightGrams": 5000
+}

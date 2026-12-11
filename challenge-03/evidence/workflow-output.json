@@ -1,0 +1,20 @@
+{
+  "operator": {
+    "childId": "C-104",
+    "child": "Bo",
+    "score": 50,
+    "band": "grey",
+    "verdict": "naughty",
+    "decidedBy": "operator",
+    "giftBudget": 0
+  },
+  "timeout": {
+    "childId": "C-104",
+    "child": "Bo",
+    "score": 50,
+    "band": "grey",
+    "verdict": "nice",
+    "decidedBy": "timeout",
+    "giftBudget": 100
+  }
+}
