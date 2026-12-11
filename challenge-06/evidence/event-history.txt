@@ -1,0 +1,291 @@
++0.00s
+2026/12/11 - 18:45:51
+▸
+ExecutionStarted
+test_bank
+#
++20.41s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#1 ↓
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#2 ↓
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#3 ↓
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#4 ↓
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#5 ↓
+#
++20.42s
+2026/12/11 - 18:46:11
+▸
+TaskScheduled
+test_tube
+#6 ↓
+#
++20.46s
+2026/12/11 - 18:46:11
+▸
+TaskCompleted
+#6 ↑ 43ms
+#
++20.46s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.47s
+2026/12/11 - 18:46:11
+▸
+TaskCompleted
+#2 ↑ 51ms
+#
++20.48s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.48s
+2026/12/11 - 18:46:11
+▸
+TaskFailed
+#1 ↑ 62ms
+#
++20.48s
+2026/12/11 - 18:46:11
+▸
+TaskFailed
+#3 ↑ 63ms
+#
++20.49s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.49s
+2026/12/11 - 18:46:11
+TimerCreated
+retry test_tube
+#7 ↓
+#
++20.49s
+2026/12/11 - 18:46:11
+TimerCreated
+retry test_tube
+#8 ↓
+#
++20.49s
+2026/12/11 - 18:46:11
+▸
+TaskCompleted
+#4 ↑ 78ms
+#
++20.51s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.52s
+2026/12/11 - 18:46:11
+▸
+TaskFailed
+#5 ↑ 99ms
+#
++20.52s
+2026/12/11 - 18:46:11
+OrchestratorStarted
+#
++20.52s
+2026/12/11 - 18:46:11
+TimerCreated
+retry test_tube
+#9 ↓
+#
++21.49s
+2026/12/11 - 18:46:12
+OrchestratorStarted
+#
++21.49s
+2026/12/11 - 18:46:12
+TimerFired
+#8 ↑ 998ms
+#
++21.49s
+2026/12/11 - 18:46:12
+▸
+TaskScheduled
+test_tube
+#10 ↓
+#
++21.50s
+2026/12/11 - 18:46:12
+OrchestratorStarted
+#
++21.50s
+2026/12/11 - 18:46:12
+TimerFired
+#7 ↑ 1.0s
+#
++21.50s
+2026/12/11 - 18:46:12
+▸
+TaskScheduled
+test_tube
+#11 ↓
+#
++21.50s
+2026/12/11 - 18:46:12
+▸
+TaskCompleted
+#10 ↑ 11ms
+#
++21.52s
+2026/12/11 - 18:46:12
+OrchestratorStarted
+#
++21.52s
+2026/12/11 - 18:46:12
+OrchestratorStarted
+#
++21.52s
+2026/12/11 - 18:46:12
+TimerFired
+#9 ↑ 999ms
+#
++21.52s
+2026/12/11 - 18:46:12
+▸
+TaskScheduled
+test_tube
+#12 ↓
+#
++21.53s
+2026/12/11 - 18:46:12
+▸
+TaskFailed
+#12 ↑ 9ms
+#
++21.54s
+2026/12/11 - 18:46:12
+OrchestratorStarted
+#
++21.54s
+2026/12/11 - 18:46:12
+TimerCreated
+retry test_tube
+#13 ↓
+#
++21.54s
+2026/12/11 - 18:46:13
+▸
+TaskFailed
+#11 ↑ 38ms
+#
++21.55s
+2026/12/11 - 18:46:13
+OrchestratorStarted
+#
++21.55s
+2026/12/11 - 18:46:13
+TimerCreated
+retry test_tube
+#14 ↓
+#
++23.54s
+2026/12/11 - 18:46:14
+OrchestratorStarted
+#
++23.54s
+2026/12/11 - 18:46:14
+TimerFired
+#13 ↑ 2.0s
+#
++23.54s
+2026/12/11 - 18:46:14
+▸
+TaskScheduled
+test_tube
+#15 ↓
+#
++23.55s
+2026/12/11 - 18:46:15
+OrchestratorStarted
+#
++23.55s
+2026/12/11 - 18:46:15
+TimerFired
+#14 ↑ 2.0s
+#
++23.55s
+2026/12/11 - 18:46:15
+▸
+TaskScheduled
+test_tube
+#16 ↓
+#
++23.56s
+2026/12/11 - 18:46:15
+▸
+TaskCompleted
+#16 ↑ 11ms
+#
++23.57s
+2026/12/11 - 18:46:15
+OrchestratorStarted
+#
++23.57s
+2026/12/11 - 18:46:15
+▸
+TaskCompleted
+#15 ↑ 34ms
+#
++23.58s
+2026/12/11 - 18:46:15
+OrchestratorStarted
+#
++23.58s
+2026/12/11 - 18:46:15
+▸
+TaskScheduled
+order_replacement
+#17 ↓
+#
++23.58s
+2026/12/11 - 18:46:15
+▸
+TaskFailed
+#17 ↑ 3ms
+#
++23.59s
+2026/12/11 - 18:46:15
+OrchestratorStarted
+#
++23.59s
+2026/12/11 - 18:46:15
+▸
+ExecutionCompleted
+Event ID 18
+#

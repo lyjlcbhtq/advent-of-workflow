@@ -1,0 +1,48 @@
+{
+  "instance": "bank-cloud-20261211-1840a",
+  "status": "completed",
+  "appId": "advent-station",
+  "started": "2026-12-11T10:45:45.893364934Z",
+  "completed": "2026-12-11T10:46:22.868898604Z",
+  "executionTimeMs": 36958,
+  "output": {
+    "bankId": "B-3",
+    "tubes": [
+      {
+        "tubeId": "T1",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T2",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T3",
+        "attempts": 2
+      },
+      {
+        "tubeId": "T4",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T5",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T6",
+        "attempts": 1
+      }
+    ],
+    "totalAttempts": 11,
+    "worn": [
+      "T1",
+      "T3",
+      "T5"
+    ],
+    "wornCount": 3,
+    "replacement": {
+      "status": "failed",
+      "reason": "supplier closed"
+    }
+  }
+}

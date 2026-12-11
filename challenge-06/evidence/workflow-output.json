@@ -1,0 +1,40 @@
+{
+  "bankId": "B-3",
+  "tubes": [
+    {
+      "tubeId": "T1",
+      "attempts": 3
+    },
+    {
+      "tubeId": "T2",
+      "attempts": 1
+    },
+    {
+      "tubeId": "T3",
+      "attempts": 2
+    },
+    {
+      "tubeId": "T4",
+      "attempts": 1
+    },
+    {
+      "tubeId": "T5",
+      "attempts": 3
+    },
+    {
+      "tubeId": "T6",
+      "attempts": 1
+    }
+  ],
+  "totalAttempts": 11,
+  "worn": [
+    "T1",
+    "T3",
+    "T5"
+  ],
+  "wornCount": 3,
+  "replacement": {
+    "status": "failed",
+    "reason": "supplier closed"
+  }
+}
