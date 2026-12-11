@@ -8,7 +8,7 @@ For Ada's official letter, Dapr returned the wish codes **BIK, CHM, PUP**, a sco
 
 ![All 12 entries in the local Dapr Dev Dashboard event history](evidence/event-history.png)
 
-The [full workflow detail](evidence/workflow-detail.png) also shows the input and output. Both images are screenshots of the official local dashboard. This run used open-source Dapr. No Diagrid Cloud bonus is claimed.
+The [full workflow detail](evidence/workflow-detail.png) also shows the input and output. Both images are screenshots of the official local dashboard. A second run of the same code completed in the free Diagrid Cloud project on 11 December 2026. Its instance ID is `letter-cloud-1211-1651`. The [cloud workflow graph](evidence/diagrid-graph.png) shows the same three activities. Both kinds of evidence are included for organizer review.
 
 ## Run it
 
