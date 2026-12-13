@@ -1,0 +1,16 @@
+{
+  "bookingId": "BK-12",
+  "status": "compensated",
+  "failedStep": "assign-pilot",
+  "completedSteps": [
+    "reserve-stock",
+    "reserve-wrapping-line",
+    "reserve-sleigh-bay"
+  ],
+  "compensations": [
+    "release-sleigh-bay",
+    "release-wrapping-line",
+    "release-stock"
+  ],
+  "compensationsRun": 3
+}

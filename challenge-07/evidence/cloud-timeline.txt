@@ -1,0 +1,211 @@
+Event history
+​
+book_sleigh
+ExecutionStarted
+
+07:16:23 PM - 13 Dec 2026
+
+(592.63ms)
+
+reserve-stock
+TaskScheduled
+
+07:16:23 PM - 13 Dec 2026
+
+(299.35ms)
+
+Event ID:
+
+1
+
+reserve-stock
+TaskCompleted
+
+07:16:24 PM - 13 Dec 2026
+
+(274.73ms)
+
+reserve-wrapping-line
+TaskScheduled
+
+07:16:24 PM - 13 Dec 2026
+
+(286.86ms)
+
+Event ID:
+
+2
+
+reserve-wrapping-line
+TaskCompleted
+
+07:16:24 PM - 13 Dec 2026
+
+(263.40ms)
+
+reserve-sleigh-bay
+TaskScheduled
+
+07:16:25 PM - 13 Dec 2026
+
+(253.96ms)
+
+Event ID:
+
+3
+
+reserve-sleigh-bay
+TaskCompleted
+
+07:16:25 PM - 13 Dec 2026
+
+(255.73ms)
+
+assign-pilot
+TaskScheduled
+
+07:16:25 PM - 13 Dec 2026
+
+(276.98ms)
+
+Event ID:
+
+4
+
+assign-pilot
+TaskFailed
+
+07:16:25 PM - 13 Dec 2026
+
+(337.48ms)
+
+TimerCreated
+TimerCreated
+
+07:16:26 PM - 13 Dec 2026
+
+(663.99ms)
+
+Event ID:
+
+5
+
+TimerFired
+TimerFired
+
+07:16:26 PM - 13 Dec 2026
+
+(2.24s)
+
+assign-pilot
+TaskScheduled
+
+07:16:29 PM - 13 Dec 2026
+
+(573.57ms)
+
+Event ID:
+
+6
+
+assign-pilot
+TaskFailed
+
+07:16:29 PM - 13 Dec 2026
+
+(285.67ms)
+
+TimerCreated
+TimerCreated
+
+07:16:29 PM - 13 Dec 2026
+
+(1.72s)
+
+Event ID:
+
+7
+
+TimerFired
+TimerFired
+
+07:16:31 PM - 13 Dec 2026
+
+(257.65ms)
+
+assign-pilot
+TaskScheduled
+
+07:16:31 PM - 13 Dec 2026
+
+(256.78ms)
+
+Event ID:
+
+8
+
+assign-pilot
+TaskFailed
+
+07:16:32 PM - 13 Dec 2026
+
+(307.43ms)
+
+release-sleigh-bay
+TaskScheduled
+
+07:16:32 PM - 13 Dec 2026
+
+(262.88ms)
+
+Event ID:
+
+9
+
+release-sleigh-bay
+TaskCompleted
+
+07:16:32 PM - 13 Dec 2026
+
+(256.45ms)
+
+release-wrapping-line
+TaskScheduled
+
+07:16:32 PM - 13 Dec 2026
+
+(259.67ms)
+
+Event ID:
+
+10
+
+release-wrapping-line
+TaskCompleted
+
+07:16:33 PM - 13 Dec 2026
+
+(256.94ms)
+
+release-stock
+TaskScheduled
+
+07:16:33 PM - 13 Dec 2026
+
+(826.80ms)
+
+Event ID:
+
+11
+
+release-stock
+TaskCompleted
+
+07:16:34 PM - 13 Dec 2026
+
+(261.53ms)
+
+book_sleigh
+ExecutionCompleted
+
+07:16:34 PM - 13 Dec 2026
