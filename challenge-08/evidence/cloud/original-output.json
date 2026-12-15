@@ -1,0 +1,23 @@
+{
+  "missionId": "XMAS-26",
+  "status": "launched",
+  "stagesCompleted": 4,
+  "stages": [
+    {
+      "stage": "fuel",
+      "status": "complete"
+    },
+    {
+      "stage": "align-gyros",
+      "status": "complete"
+    },
+    {
+      "stage": "warm-engines",
+      "status": "complete"
+    },
+    {
+      "stage": "ignite",
+      "status": "complete"
+    }
+  ]
+}

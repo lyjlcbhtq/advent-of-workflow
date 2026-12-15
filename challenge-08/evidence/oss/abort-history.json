@@ -1,0 +1,74 @@
+[
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:21:12.519382",
+    "rerunnable": false
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_STARTED",
+    "name": "launch_sequence",
+    "sourceId": null,
+    "at": "2026-12-15T10:21:12.506382",
+    "rerunnable": false
+  },
+  {
+    "eventId": 1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "launch_stage",
+    "sourceId": null,
+    "at": "2026-12-15T10:23:05.007083",
+    "rerunnable": true
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:23:05.030268",
+    "rerunnable": false
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 1,
+    "at": "2026-12-15T10:23:05.023166",
+    "rerunnable": false
+  },
+  {
+    "eventId": 2,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:23:05.032946",
+    "rerunnable": true
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:23:06.067981",
+    "rerunnable": false
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_TERMINATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:23:06.059237",
+    "rerunnable": false
+  },
+  {
+    "eventId": 3,
+    "kind": "EXECUTION_COMPLETED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-15T10:23:06.069582",
+    "rerunnable": false
+  }
+]

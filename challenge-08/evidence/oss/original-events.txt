@@ -1,0 +1,154 @@
+EVENT HISTORY
+28 events
+Oldest first
++0.00s
+2026/12/15 - 18:21:12
+▸
+ExecutionStarted
+launch_sequence
+#
++0.01s
+2026/12/15 - 18:21:12
+OrchestratorStarted
+#
++0.02s
+2026/12/15 - 18:21:12
+SubOrchestrationCreated
+launch_stage
+advent8-9e2bddd83bcf480e9478049429f6109e:0001
+#1 ↓
+#
++0.04s
+2026/12/15 - 18:21:12
+▸
+SubOrchestrationCompleted
+#1 ↑ 19ms
+#
++0.05s
+2026/12/15 - 18:21:12
+OrchestratorStarted
+#
++0.05s
+2026/12/15 - 18:21:12
+TimerCreated
+fires at 2026/12/15 - 18:21:42
+#2 ↓
+#
++1.06s
+2026/12/15 - 18:21:13
+ExecutionSuspended
+#
++1.07s
+2026/12/15 - 18:21:13
+OrchestratorStarted
+#
++3.14s
+2026/12/15 - 18:21:15
+ExecutionResumed
+#
++3.15s
+2026/12/15 - 18:21:15
+OrchestratorStarted
+#
++30.05s
+2026/12/15 - 18:21:42
+OrchestratorStarted
+#
++30.05s
+2026/12/15 - 18:21:42
+TimerFired
+#2 ↑ 30s
+#
++30.05s
+2026/12/15 - 18:21:42
+SubOrchestrationCreated
+launch_stage
+advent8-9e2bddd83bcf480e9478049429f6109e:0003
+#3 ↓
+#
++30.06s
+2026/12/15 - 18:21:42
+▸
+SubOrchestrationCompleted
+#3 ↑ 14ms
+#
++30.07s
+2026/12/15 - 18:21:42
+OrchestratorStarted
+#
++30.07s
+2026/12/15 - 18:21:42
+TimerCreated
+fires at 2026/12/15 - 18:22:12
+#4 ↓
+#
++1m0.07s
+2026/12/15 - 18:22:12
+OrchestratorStarted
+#
++1m0.07s
+2026/12/15 - 18:22:12
+TimerFired
+#4 ↑ 30s
+#
++1m0.07s
+2026/12/15 - 18:22:12
+SubOrchestrationCreated
+launch_stage
+advent8-9e2bddd83bcf480e9478049429f6109e:0005
+#5 ↓
+#
++1m0.09s
+2026/12/15 - 18:22:12
+▸
+SubOrchestrationCompleted
+#5 ↑ 14ms
+#
++1m0.09s
+2026/12/15 - 18:22:12
+OrchestratorStarted
+#
++1m0.09s
+2026/12/15 - 18:22:12
+TimerCreated
+wait for event go-no-go · no timeout
+#6 ↓
+#
++1m1.01s
+2026/12/15 - 18:22:13
+▸
+EventRaised
+go-no-go
+#6 ↑ 915ms
+#
++1m1.02s
+2026/12/15 - 18:22:13
+OrchestratorStarted
+#
++1m1.02s
+2026/12/15 - 18:22:13
+SubOrchestrationCreated
+launch_stage
+advent8-9e2bddd83bcf480e9478049429f6109e:0007
+#7 ↓
+#
++1m1.04s
+2026/12/15 - 18:22:13
+▸
+SubOrchestrationCompleted
+#7 ↑ 16ms
+#
++1m1.04s
+2026/12/15 - 18:22:13
+OrchestratorStarted
+#
++1m1.04s
+2026/12/15 - 18:22:13
+▸
+ExecutionCompleted
+Event ID 8
+#
+
+Back to the list to see the overview, filters, and bulk purge.
+
+CLI
