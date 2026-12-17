@@ -1,0 +1,9 @@
+{
+  "phase": "start-v1",
+  "workflow": "plan_route_v1",
+  "instanceId": "route-v1-oss-1217a",
+  "status": "running",
+  "customStatus": "awaiting-dispatch",
+  "startedAtUtc": "2026-12-17T13:30:11.796+00:00",
+  "waitingAtUtc": "2026-12-17T13:30:32.255+00:00"
+}

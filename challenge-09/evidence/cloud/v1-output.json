@@ -1,0 +1,15 @@
+{
+  "routeId": "R-9",
+  "version": "v1",
+  "regions": [
+    {
+      "region": "north",
+      "legs": 4
+    },
+    {
+      "region": "east",
+      "legs": 3
+    }
+  ],
+  "totalLegs": 7
+}

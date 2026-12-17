@@ -1,0 +1,49 @@
+{
+  "phase": "ship-v2",
+  "stateStore": "kvstore",
+  "upgradedAtUtc": "2026-12-17T14:20:17.815+00:00",
+  "v1": {
+    "instanceId": "route-v1-cloud-1217a",
+    "workflowName": "plan_route_v1",
+    "dispatchedAtUtc": "2026-12-17T14:20:24.571+00:00",
+    "output": {
+      "routeId": "R-9",
+      "version": "v1",
+      "regions": [
+        {
+          "region": "north",
+          "legs": 4
+        },
+        {
+          "region": "east",
+          "legs": 3
+        }
+      ],
+      "totalLegs": 7
+    }
+  },
+  "v2": {
+    "instanceId": "route-v2-cloud-1217a",
+    "workflowName": "plan_route_v2",
+    "startedAtUtc": "2026-12-17T14:20:22.053+00:00",
+    "waitingAtUtc": "2026-12-17T14:20:24.571+00:00",
+    "dispatchedAtUtc": "2026-12-17T14:20:25.314+00:00",
+    "airspacePersistedAttempts": 2,
+    "output": {
+      "routeId": "R-9",
+      "version": "v2",
+      "regions": [
+        {
+          "region": "north",
+          "legs": 4
+        },
+        {
+          "region": "east",
+          "legs": 3
+        }
+      ],
+      "airspace": "clear",
+      "totalLegs": 7
+    }
+  }
+}

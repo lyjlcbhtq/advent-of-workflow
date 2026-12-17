@@ -1,0 +1,86 @@
+[
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:19:48.409659"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_STARTED",
+    "name": "plan_route_v1",
+    "sourceId": null,
+    "at": "2026-12-17T14:19:48.399945"
+  },
+  {
+    "eventId": 1,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:19:48.969179"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:20:24.929952"
+  },
+  {
+    "eventId": -1,
+    "kind": "EVENT_RAISED",
+    "name": "dispatch",
+    "sourceId": null,
+    "at": "2026-12-17T14:20:24.921040"
+  },
+  {
+    "eventId": 2,
+    "kind": "TASK_SCHEDULED",
+    "name": "plan_region",
+    "sourceId": null,
+    "at": "2026-12-17T14:20:25.471686"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:20:26.025260"
+  },
+  {
+    "eventId": -1,
+    "kind": "TASK_COMPLETED",
+    "name": null,
+    "sourceId": 2,
+    "at": "2026-12-17T14:20:26.024970"
+  },
+  {
+    "eventId": 3,
+    "kind": "TASK_SCHEDULED",
+    "name": "plan_region",
+    "sourceId": null,
+    "at": "2026-12-17T14:20:26.574536"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:20:27.118683"
+  },
+  {
+    "eventId": -1,
+    "kind": "TASK_COMPLETED",
+    "name": null,
+    "sourceId": 3,
+    "at": "2026-12-17T14:20:27.118468"
+  },
+  {
+    "eventId": 4,
+    "kind": "EXECUTION_COMPLETED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T14:20:27.663586"
+  }
+]

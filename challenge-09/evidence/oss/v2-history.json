@@ -1,0 +1,149 @@
+[
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.946393"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_STARTED",
+    "name": "plan_route_v2",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.942099"
+  },
+  {
+    "eventId": 1,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.947637"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.953310"
+  },
+  {
+    "eventId": -1,
+    "kind": "EVENT_RAISED",
+    "name": "dispatch",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.951751"
+  },
+  {
+    "eventId": 2,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "plan_region_child",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.953855"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.964353"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 2,
+    "at": "2026-12-17T13:30:34.962808"
+  },
+  {
+    "eventId": 3,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "plan_region_child",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.964872"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.973393"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 3,
+    "at": "2026-12-17T13:30:34.971850"
+  },
+  {
+    "eventId": 4,
+    "kind": "TASK_SCHEDULED",
+    "name": "check_airspace",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:34.974423"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:35.005601"
+  },
+  {
+    "eventId": -1,
+    "kind": "TASK_FAILED",
+    "name": null,
+    "sourceId": 4,
+    "at": "2026-12-17T13:30:35.004013"
+  },
+  {
+    "eventId": 5,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:35.006658"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:36.006522"
+  },
+  {
+    "eventId": -1,
+    "kind": "TIMER_FIRED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:36.005952"
+  },
+  {
+    "eventId": 6,
+    "kind": "TASK_SCHEDULED",
+    "name": "check_airspace",
+    "sourceId": null,
+    "at": "2026-12-17T13:30:36.008168"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:36.037158"
+  },
+  {
+    "eventId": -1,
+    "kind": "TASK_COMPLETED",
+    "name": null,
+    "sourceId": 6,
+    "at": "2026-12-17T13:30:36.035020"
+  },
+  {
+    "eventId": 7,
+    "kind": "EXECUTION_COMPLETED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-17T13:30:36.038589"
+  }
+]
