@@ -1,0 +1,86 @@
+[
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.235198"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_STARTED",
+    "name": "assemble_batch",
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.231260"
+  },
+  {
+    "eventId": 1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "assemble_crate",
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.236750"
+  },
+  {
+    "eventId": 2,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "assemble_crate",
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.236750"
+  },
+  {
+    "eventId": 3,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "assemble_crate",
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.236750"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-19T14:45:09.329886"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 2,
+    "at": "2026-12-19T14:45:09.327733"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-19T14:45:10.353245"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 3,
+    "at": "2026-12-19T14:45:10.351175"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-19T14:45:10.358529"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 1,
+    "at": "2026-12-19T14:45:10.356396"
+  },
+  {
+    "eventId": 4,
+    "kind": "EXECUTION_COMPLETED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-19T14:45:10.360100"
+  }
+]

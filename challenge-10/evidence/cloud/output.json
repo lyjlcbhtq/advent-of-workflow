@@ -1,0 +1,22 @@
+{
+  "batchId": "BATCH-19",
+  "crates": [
+    {
+      "crateId": "C1",
+      "itemCount": 4,
+      "weightGrams": 4050
+    },
+    {
+      "crateId": "C2",
+      "itemCount": 4,
+      "weightGrams": 2350
+    },
+    {
+      "crateId": "C3",
+      "itemCount": 4,
+      "weightGrams": 4200
+    }
+  ],
+  "totalItems": 12,
+  "totalWeightGrams": 10600
+}

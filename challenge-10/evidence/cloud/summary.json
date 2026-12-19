@@ -1,0 +1,29 @@
+{
+  "instanceId": "batch-19-cloud-1219a",
+  "workflow": "assemble_batch",
+  "stateStore": "kvstore",
+  "startedAtUtc": "2026-12-19T14:51:27.287+00:00",
+  "completedAtUtc": "2026-12-19T14:52:04.846+00:00",
+  "output": {
+    "batchId": "BATCH-19",
+    "crates": [
+      {
+        "crateId": "C1",
+        "itemCount": 4,
+        "weightGrams": 4050
+      },
+      {
+        "crateId": "C2",
+        "itemCount": 4,
+        "weightGrams": 2350
+      },
+      {
+        "crateId": "C3",
+        "itemCount": 4,
+        "weightGrams": 4200
+      }
+    ],
+    "totalItems": 12,
+    "totalWeightGrams": 10600
+  }
+}

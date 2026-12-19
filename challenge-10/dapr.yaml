@@ -1,0 +1,8 @@
+version: 1
+common:
+  resourcesPath: ""
+apps:
+  - appID: deck-four
+    appDirPath: .
+    configFilePath: ./config/config.yaml
+    command: ["python", "app.py", "--instance", "batch-19-oss", "--out", "evidence/oss"]
