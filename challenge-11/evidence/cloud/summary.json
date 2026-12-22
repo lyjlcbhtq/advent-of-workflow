@@ -1,0 +1,38 @@
+{
+  "instanceId": "sh-21-cloud-1222a",
+  "workflow": "process_shipment",
+  "workshopAppId": "southern-workshop",
+  "carrierEvent": "polar-express",
+  "startedAtUtc": "2026-12-22T07:56:26.407+00:00",
+  "completedAtUtc": "2026-12-22T07:56:51.886+00:00",
+  "output": {
+    "shipmentId": "SH-21",
+    "colour": "red",
+    "toys": [
+      {
+        "toy": "TRAIN",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "DOLL",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "KITE",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 2
+      }
+    ],
+    "paintAttempts": 4,
+    "carrier": "polar-express",
+    "qualityCheck": {
+      "passed": true,
+      "checkedBy": "southern-workshop"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "shipmentId": "SH-21",
+  "colour": "red",
+  "toys": [
+    {
+      "toy": "TRAIN",
+      "colour": "red",
+      "paintedBy": "southern-workshop",
+      "attempts": 1
+    },
+    {
+      "toy": "DOLL",
+      "colour": "red",
+      "paintedBy": "southern-workshop",
+      "attempts": 1
+    },
+    {
+      "toy": "KITE",
+      "colour": "red",
+      "paintedBy": "southern-workshop",
+      "attempts": 2
+    }
+  ],
+  "paintAttempts": 4,
+  "carrier": "polar-express",
+  "qualityCheck": {
+    "passed": true,
+    "checkedBy": "southern-workshop"
+  }
+}

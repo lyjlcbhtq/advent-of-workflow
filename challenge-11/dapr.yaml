@@ -1,0 +1,10 @@
+version: 1
+common:
+  resourcesPath: ""
+apps:
+  - appID: southern-workshop
+    appDirPath: .
+    command: ["python", "southern_workshop.py"]
+  - appID: station
+    appDirPath: .
+    command: ["python", "station.py", "--instance", "sh-21-oss", "--out", "evidence/oss"]
