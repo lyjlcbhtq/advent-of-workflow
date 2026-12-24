@@ -1,0 +1,102 @@
+[
+  {
+    "atUtc": "2026-12-24T01:35:52.253+00:00",
+    "action": "schedule_new_workflow",
+    "detail": {
+      "instanceId": "xmas-eve-oss-1224a",
+      "workflow": "christmas_eve_launch"
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.257+00:00",
+    "action": "get_workflow_state",
+    "detail": {
+      "instanceId": "xmas-eve-oss-1224a",
+      "name": "christmas_eve_launch",
+      "runtimeStatus": "RUNNING",
+      "createdAt": "2026-12-24T01:35:52.233618",
+      "lastUpdatedAt": "2026-12-24T01:35:52.242236",
+      "output": null
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.562+00:00",
+    "action": "hold_check",
+    "detail": {
+      "reachedHoldAfterFuelSleigh": true
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.576+00:00",
+    "action": "pause_workflow",
+    "detail": {
+      "instanceId": "xmas-eve-oss-1224a",
+      "name": "christmas_eve_launch",
+      "runtimeStatus": "SUSPENDED",
+      "createdAt": "2026-12-24T01:35:52.233618",
+      "lastUpdatedAt": "2026-12-24T01:35:52.564008",
+      "output": null
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.586+00:00",
+    "action": "resume_workflow",
+    "detail": {
+      "instanceId": "xmas-eve-oss-1224a",
+      "name": "christmas_eve_launch",
+      "runtimeStatus": "RUNNING",
+      "createdAt": "2026-12-24T01:35:52.233618",
+      "lastUpdatedAt": "2026-12-24T01:35:52.577515",
+      "output": null
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.589+00:00",
+    "action": "raise_workflow_event",
+    "detail": {
+      "eventName": "go-no-go",
+      "data": {
+        "decision": "go"
+      }
+    }
+  },
+  {
+    "atUtc": "2026-12-24T01:35:52.590+00:00",
+    "action": "wait_for_workflow_completion",
+    "detail": {
+      "instanceId": "xmas-eve-oss-1224a",
+      "name": "christmas_eve_launch",
+      "runtimeStatus": "COMPLETED",
+      "createdAt": "2026-12-24T01:35:52.233618",
+      "lastUpdatedAt": "2026-12-24T01:35:52.590631",
+      "output": {
+        "launchId": "XMAS-EVE-26",
+        "status": "launched",
+        "districts": [
+          {
+            "district": "north-ridge",
+            "households": 120,
+            "sleighLoads": 3,
+            "manifestId": "MAN-north-ridge"
+          },
+          {
+            "district": "glacier-bay",
+            "households": 75,
+            "sleighLoads": 2,
+            "manifestId": "MAN-glacier-bay"
+          },
+          {
+            "district": "aurora-flats",
+            "households": 210,
+            "sleighLoads": 5,
+            "manifestId": "MAN-aurora-flats"
+          }
+        ],
+        "totalSleighLoads": 10,
+        "fuelKg": 900,
+        "fueledBy": "hangar",
+        "decision": "go"
+      }
+    }
+  }
+]

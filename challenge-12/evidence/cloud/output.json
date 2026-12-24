@@ -1,0 +1,28 @@
+{
+  "launchId": "XMAS-EVE-26",
+  "status": "launched",
+  "districts": [
+    {
+      "district": "north-ridge",
+      "households": 120,
+      "sleighLoads": 3,
+      "manifestId": "MAN-north-ridge"
+    },
+    {
+      "district": "glacier-bay",
+      "households": 75,
+      "sleighLoads": 2,
+      "manifestId": "MAN-glacier-bay"
+    },
+    {
+      "district": "aurora-flats",
+      "households": 210,
+      "sleighLoads": 5,
+      "manifestId": "MAN-aurora-flats"
+    }
+  ],
+  "totalSleighLoads": 10,
+  "fuelKg": 900,
+  "fueledBy": "hangar",
+  "decision": "go"
+}

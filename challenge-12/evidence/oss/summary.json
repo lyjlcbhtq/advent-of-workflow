@@ -1,0 +1,41 @@
+{
+  "instanceId": "xmas-eve-oss-1224a",
+  "workflow": "christmas_eve_launch",
+  "managementCalls": [
+    "schedule_new_workflow",
+    "get_workflow_state",
+    "hold_check",
+    "pause_workflow",
+    "resume_workflow",
+    "raise_workflow_event",
+    "wait_for_workflow_completion"
+  ],
+  "output": {
+    "launchId": "XMAS-EVE-26",
+    "status": "launched",
+    "districts": [
+      {
+        "district": "north-ridge",
+        "households": 120,
+        "sleighLoads": 3,
+        "manifestId": "MAN-north-ridge"
+      },
+      {
+        "district": "glacier-bay",
+        "households": 75,
+        "sleighLoads": 2,
+        "manifestId": "MAN-glacier-bay"
+      },
+      {
+        "district": "aurora-flats",
+        "households": 210,
+        "sleighLoads": 5,
+        "manifestId": "MAN-aurora-flats"
+      }
+    ],
+    "totalSleighLoads": 10,
+    "fuelKg": 900,
+    "fueledBy": "hangar",
+    "decision": "go"
+  }
+}

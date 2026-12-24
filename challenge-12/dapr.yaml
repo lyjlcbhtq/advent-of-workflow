@@ -1,0 +1,10 @@
+version: 1
+common:
+  resourcesPath: ""
+apps:
+  - appID: hangar
+    appDirPath: .
+    command: ["python", "hangar.py"]
+  - appID: station
+    appDirPath: .
+    command: ["python", "station.py"]

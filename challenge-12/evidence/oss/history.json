@@ -1,0 +1,163 @@
+[
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.239603"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_STARTED",
+    "name": "christmas_eve_launch",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.233618"
+  },
+  {
+    "eventId": 1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "plan_district",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.242236"
+  },
+  {
+    "eventId": 2,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "plan_district",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.242236"
+  },
+  {
+    "eventId": 3,
+    "kind": "CHILD_WORKFLOW_INSTANCE_CREATED",
+    "name": "plan_district",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.242236"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.278356"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 1,
+    "at": "2026-12-24T01:35:52.274914"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.284369"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 2,
+    "at": "2026-12-24T01:35:52.278892"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.289697"
+  },
+  {
+    "eventId": -1,
+    "kind": "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+    "name": null,
+    "sourceId": 3,
+    "at": "2026-12-24T01:35:52.284369"
+  },
+  {
+    "eventId": 4,
+    "kind": "TASK_SCHEDULED",
+    "name": "fuel-sleigh",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.291863"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.304067"
+  },
+  {
+    "eventId": -1,
+    "kind": "TASK_COMPLETED",
+    "name": null,
+    "sourceId": 4,
+    "at": "2026-12-24T01:35:52.298823"
+  },
+  {
+    "eventId": 5,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.306700"
+  },
+  {
+    "eventId": 6,
+    "kind": "TIMER_CREATED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.306700"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.570127"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_SUSPENDED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.564008"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.580783"
+  },
+  {
+    "eventId": -1,
+    "kind": "EXECUTION_RESUMED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.577515"
+  },
+  {
+    "eventId": -1,
+    "kind": "WORKFLOW_STARTED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.590113"
+  },
+  {
+    "eventId": -1,
+    "kind": "EVENT_RAISED",
+    "name": "go-no-go",
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.586866"
+  },
+  {
+    "eventId": 7,
+    "kind": "EXECUTION_COMPLETED",
+    "name": null,
+    "sourceId": null,
+    "at": "2026-12-24T01:35:52.590631"
+  }
+]
